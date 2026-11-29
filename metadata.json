@@ -1,0 +1,8 @@
+{
+  "name": "PathwayBridge",
+  "description": "Verified global migration, study abroad, and skilled work pathway portal connecting students and skilled workers across Asia with official requirements, costs, and step-by-step preparation tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
